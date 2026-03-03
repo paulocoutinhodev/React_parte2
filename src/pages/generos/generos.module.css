@@ -1,0 +1,69 @@
+.divgeral {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+}
+.divcard {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.linkvermais {
+  text-decoration: none;
+  color: black;
+}
+.estiloinput {
+  width: 800px;
+  height: 10px;
+  top: 165px;
+  left: 320px;
+  gap: 10px;
+  border-radius: 4px;
+  padding-top: 10px;
+  padding-right: 20px;
+  padding-bottom: 10px;
+  padding-left: 20px;
+  background: #f4f4ff;
+  border: none;
+}
+.linkcard {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Div dentro do card parte inferior */
+.divdentrocard {
+  display: flex;
+  gap: 20px;
+  align-items: flex-end;
+}
+
+/* Div dentro do card parte inferior direito*/
+
+.divdentrocard_dir {
+  display: flex;
+  width: 100%;
+
+  font-family: Manrope;
+  font-style: Bold;
+  color: #6251dd;
+}
+.divdentrocard_esq {
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+  width: 100%;
+}
+
+.divdentrocard_esq_paragrafo {
+  margin: 0%;
+}
+.divdentrocard_esq_titulo {
+  margin: 0%;
+}
+
+.divvermais {
+  width: 100%;
+}

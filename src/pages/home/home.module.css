@@ -1,0 +1,100 @@
+.divmae {
+  display: flex;
+  flex-direction: column;
+padding-bottom:100px;
+  gap: 60px;
+}
+.divfilho {
+  display: flex;
+  width: 100%;
+  gap: 20px;
+  border-radius: 4px;
+  padding: 10px;
+
+  background: #f4f4ff;
+
+  box-sizing: border-box;
+  border: 1px solid #0909371A
+}
+
+/* div com titulo e autor  */
+.diva {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* div com preço, titulo e autor  */
+.divb {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+/* estilo dos paragrafos */
+
+.titulo {
+  margin: 0px;
+  font-family: Manrope;
+  font-weight: 600px;
+  font-style: SemiBold;
+  font-size: 20px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.autor {
+  margin: 0px;
+  font-family: Manrope;
+  font-weight: 600px;
+  color: #09093799;
+}
+
+.preco {
+  margin: 0px;
+  font-family: Manrope;
+  font-weight: 700px;
+
+  font-size: 24px;
+
+  color: #6251dd;
+}
+
+.divsuperior {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: Manrope;
+}
+
+.vermais {
+  font-family: Manrope;
+text-decoration: none;
+  color: #ef6b4a;
+  
+font-weight: 700px;
+font-style: Bold;
+font-size: 20px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+
+.separar {
+  display: flex;
+  gap: 30px;
+  width: 100%;
+}
+
+.geral {
+  display: flex;
+
+  flex-direction: column;
+  gap: 90px;
+  align-items: center;
+}
+
+.estiloImagem {
+  width: 100%;
+}

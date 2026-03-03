@@ -1,0 +1,15 @@
+
+
+/* div mãe da header */
+.imagens {
+    width: 100%;
+  display: flex;
+  justify-content: space-between;
+  
+}
+
+/* div filha da esquerda */
+.divesq{ display: flex ;padding: 20px  0px  0px 60px ;}
+
+/* div filha da direita */
+.divdir{display: flex ;padding: 20px  60px  0px 0px ; gap:10px}
